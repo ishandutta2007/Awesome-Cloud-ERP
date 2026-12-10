@@ -174,13 +174,17 @@ Open-source Cloud ERP, modular business suites, billing engines, and programmabl
 
 ## 📈 Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-ERP&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Cloud-ERP&Date)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-ERP&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-ERP&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If you find this repository helpful, please consider giving it a ⭐ on GitHub and sharing it with your team!
+Thank you for exploring **Awesome Cloud ERP**! 🙏 If you find this directory helpful, please consider:
+- ⭐ **Starring** this repository on GitHub
+- 🍴 **Forking** and contributing new Cloud ERP platforms or open-source tools
+- 📢 **Sharing** it with your engineering, finance, and operations teams
+- ☕ **Buying me a coffee / Sponsoring** via the [GitHub Sponsor Dashboard](https://github.com/sponsors/ishandutta2007)
 
 ---
 
