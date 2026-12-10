@@ -6,21 +6,16 @@
 
 <div align="center">
 
+![Awesome Cloud ERP Banner](assets/banner.svg)
 
+<br/>
 
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-[![GitHub_Stars](https://shields.io)](https://github.com)
-
-[![GitHub Forks](https://shields.io)](https://github.com)
-
-[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
-
-[![License: MIT](https://shields.io)](LICENSE)
-
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
-
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Cloud-ERP?style=social)](https://github.com/ishandutta2007/Awesome-Cloud-ERP/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Cloud-ERP?style=social)](https://github.com/ishandutta2007/Awesome-Cloud-ERP/network/members)
+[![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 </div>
 
@@ -151,3 +146,50 @@ Below is a detailed comparison of commercial Enterprise and Mid-Market Cloud ERP
 | **[IFS Cloud](https://ifs.com)** | **~$10B+ Valuation** (€10B+ valuation; EQT & TA Associates) | 🛠️ Composable cloud ERP, Enterprise Asset Management (EAM), and Field Service Management (FSM) platform for asset-intensive enterprises. | Aerospace & defense, energy/utilities, construction, manufacturing, service; ERP/EAM/FSM | **~$120–$200+/user/month** (Enterprise subscription tiered by user roles, typically ~$30,000+/year minimum) | **No permanent free tier**; custom enterprise evaluation and guided sandbox walkthrough |
 
 | **[Acumatica Cloud ERP](https://acumatica.com)** | **~$2B+ Est. Scale** (EQT Private Equity backed) | ☁️ Modern mid-market cloud ERP featuring consumption-based (unlimited user) licensing and open xRP customization architecture. | Distribution, manufacturing, construction, retail/commerce; Financials, WMS, MRP, CRM | **Starts ~$1,500–$2,000+/month** (Unlimited users; priced by resource/transaction volume) | **No permanent free tier**; partner-led personalized demo and sandbox evaluation |
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+Open-source Cloud ERP, modular business suites, billing engines, and programmable financial cores offering full source-code ownership, self-hosting, and zero vendor lock-in.
+
+### Top Open-Source Repositories (Ranked by Stars)
+
+1. **[Odoo](https://github.com/odoo/odoo)** [![GitHub Repo stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) — 🟣 Full-stack modular open-source ERP & CRM suite covering Accounting, Inventory, Manufacturing (MRP), eCommerce, HR, and POS (Python / PostgreSQL).
+2. **[ERPNext](https://github.com/frappe/erpnext)** [![GitHub Repo stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) — 🔵 100% open-source, cloud-ready ERP built on the Frappe Framework for Accounting, Manufacturing, Supply Chain, Healthcare, Education, and Retail.
+3. **[Lago](https://github.com/getlago/lago)** [![GitHub Repo stars](https://img.shields.io/github/stars/getlago/lago?style=social&color=white)](https://github.com/getlago/lago/stargazers) — ⚡ Open-source metering and usage-based billing API designed as an alternative to enterprise subscription & Quote-to-Cash billing engines.
+4. **[Dolibarr](https://github.com/Dolibarr/dolibarr)** [![GitHub Repo stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers) — 🟢 Lightweight, modular open-source ERP & CRM for SMBs, freelancers, and foundations covering invoicing, inventory, HR, and projects (PHP).
+5. **[Kill Bill](https://github.com/killbill/killbill)** [![GitHub Repo stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers) — 💳 Open-source subscription billing, invoicing, and payment orchestration platform for high-scale enterprise finance teams (Java).
+6. **[Frappe HR](https://github.com/frappe/hrms)** [![GitHub Repo stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers) — 👥 Modern open-source Human Capital Management (HCM) & Payroll suite with mobile self-service, leave, expense claims, and shift management.
+7. **[Formance Ledger](https://github.com/formancehq/ledger)** [![GitHub Repo stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers) — 📒 Programmable double-entry financial core and immutable ledger for fintechs, marketplaces, and modern ERP backbones (Go).
+8. **[Apache Fineract](https://github.com/apache/fineract)** [![GitHub Repo stars](https://img.shields.io/github/stars/apache/fineract?style=social&color=white)](https://github.com/apache/fineract/stargazers) — 🏦 Enterprise-grade open-source core banking, accounting, and financial services platform under the Apache Software Foundation.
+9. **[Apache OFBiz](https://github.com/apache/ofbiz-framework)** [![GitHub Repo stars](https://img.shields.io/github/stars/apache/ofbiz-framework?style=social&color=white)](https://github.com/apache/ofbiz-framework/stargazers) — 🏛️ Mature Apache-licensed enterprise automation suite providing ERP, CRM, eCommerce, SCM, MRP, and accounting components (Java).
+10. **[iDempiere](https://github.com/idempiere/idempiere)** [![GitHub Repo stars](https://img.shields.io/github/stars/idempiere/idempiere?style=social&color=white)](https://github.com/idempiere/idempiere/stargazers) — 🧩 OSGi-based open-source Business Suite (ERP/CRM/SCM) with multi-tenant, multi-currency, and multi-organization support (Java / PostgreSQL).
+11. **[Metasfresh](https://github.com/metasfresh/metasfresh)** [![GitHub Repo stars](https://img.shields.io/github/stars/metasfresh/metasfresh?style=social&color=white)](https://github.com/metasfresh/metasfresh/stargazers) — 🏭 Fast, modern open-source ERP tailored for wholesale, distribution, and manufacturing with EDI and warehouse management.
+12. **[Tryton](https://github.com/tryton/tryton)** [![GitHub Repo stars](https://img.shields.io/github/stars/tryton/tryton?style=social&color=white)](https://github.com/tryton/tryton/stargazers) — 🐍 Three-tier high-level general-purpose open-source ERP platform with strict modularity and Python/PostgreSQL architecture.
+13. **[LedgerSMB](https://github.com/ledgersmb/LedgerSMB)** [![GitHub Repo stars](https://img.shields.io/github/stars/ledgersmb/LedgerSMB?style=social&color=white)](https://github.com/ledgersmb/LedgerSMB/stargazers) — 📊 PostgreSQL-backed open-source double-entry accounting and ERP system for small and mid-sized businesses.
+14. **[xTuple PostBooks](https://github.com/xtuple/xtuple)** [![GitHub Repo stars](https://img.shields.io/github/stars/xtuple/xtuple?style=social&color=white)](https://github.com/xtuple/xtuple/stargazers) — 📦 Open-source accounting, CRM, and ERP suite built on PostgreSQL and Qt for manufacturing and distribution.
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-ERP&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Cloud-ERP&Date)
+
+---
+
+## 💖 Support
+
+If you find this repository helpful, please consider giving it a ⭐ on GitHub and sharing it with your team!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please feel free to submit a Pull Request to add new Cloud ERP platforms, update pricing/valuation figures, or include additional open-source ERP repositories.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, market capitalization, and valuation figures are based on publicly available information and industry estimates for informational purposes only and may vary by region, contract size, and deployment scope.
